@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: url(background.jpg);
+    background-size: cover;      /* gambar memenuhi layar */
+    background-position: center; /* posisi tengah */
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.form-box {
+    background: #fff;
+    padding: 25px;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.form-box h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.form-box input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.form-box button {
+    width: 100%;
+    padding: 10px;
+    background: #4facfe;
+    border: none;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.form-box button:hover {
+    background: #00c6fb;
+}
+
+.form-box p {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.form-box a {
+    color: #4facfe;
+    text-decoration: none;
+}
+
+.form-box a:hover {
+    text-decoration: underline;
+}
+
+.password-box {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.password-box input {
+    width: 100%;
+    padding-right: 45px;
+}
+
+.password-box .toggle {
+    position: absolute;
+    right: 15px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.password-box .toggle {
+    position: absolute;
+    right: 15px;        /* geser ke kiri dikit dari kanan */
+    top: 40%;           /* agak turun supaya lebih ke tengah */
+    transform: translateY(-50%);
+    cursor: pointer;
+    user-select: none;
+    font-size: 12px;
+}
+
+.password-box .toggle:hover {
+    color: #ffffff;
+}
+
+.form-links {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+.form-links a {
+    color: #4facfe;
+    text-decoration: none;
+}
+
+.form-links a:hover {
+    text-decoration: underline;
+}
+
+
+.pesan {
+    text-align: center;
+}
+
+.pesan h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.pesan p {
+    font-size: 15px;
+    line-height: 1.7;  /* jarak antar baris */
+    color: #555;
+}
+.instruksi {
+    font-size: 15px;   /* ukuran kecil */
+    font-style: italic; /* miring */
+    color: #000000;       /* opsional, agar tidak terlalu gelap */
+    text-align: center; /* rata tengah jika perlu */
+    margin-bottom: 10px;
+    margin-top: 4px;
+}
+.error-message {
+    color: red;
+    font-size: 11px;        /* kecil */
+    display: none;          /* default tersembunyi */
+    margin-bottom: 10px;
+}
+
